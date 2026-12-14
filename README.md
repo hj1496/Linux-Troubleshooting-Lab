@@ -17,6 +17,7 @@ Rocky Linux 8.10 환경에서 진행한 RH342 기반 Break/Fix 실습 기록입�
 | Chapter | 주요 장애 영역 | 문서 |
 |---|---|---|
 | Chapter 1 | 시스템 성능 및 로그 분석 | [Ch1 바로가기](./breakfix/ch1/) |
+| Chapter 2 | 시스템 부팅 및 systemd 장애 | [Ch2 바로가기](./breakfix/ch2) |
 | Chapter 3 | 커널 모듈 및 장치 드라이버 | [Ch3 바로가기](./breakfix/ch3/) |
 | Chapter 4 | 파일시스템 장애 | [Ch4 바로가기](./breakfix/ch4/) |
 | Chapter 5 | 스토리지 및 LVM 장애 | [Ch5 바로가기](./breakfix/ch5/) |
